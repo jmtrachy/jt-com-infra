@@ -1,0 +1,36 @@
+{
+  "version": "41.0.0",
+  "files": {
+    "b073cebcf4d61fb152a30f5a5e57a94df7f980a549fdf1a79a0b18c5750522d8": {
+      "displayName": "WildcardCert/CertificateRequestorFunction/Code",
+      "source": {
+        "path": "asset.b073cebcf4d61fb152a30f5a5e57a94df7f980a549fdf1a79a0b18c5750522d8",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "023681921339-us-west-2": {
+          "bucketName": "cdk-hnb659fds-assets-023681921339-us-west-2",
+          "objectKey": "b073cebcf4d61fb152a30f5a5e57a94df7f980a549fdf1a79a0b18c5750522d8.zip",
+          "region": "us-west-2",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::023681921339:role/cdk-hnb659fds-file-publishing-role-023681921339-us-west-2"
+        }
+      }
+    },
+    "07c3c35c41cde7b78b7b40ad97b64b9e7c796b662ca7e4a75f5f62e3b04bcf23": {
+      "displayName": "PlatformStack Template",
+      "source": {
+        "path": "PlatformStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "023681921339-us-west-2": {
+          "bucketName": "cdk-hnb659fds-assets-023681921339-us-west-2",
+          "objectKey": "07c3c35c41cde7b78b7b40ad97b64b9e7c796b662ca7e4a75f5f62e3b04bcf23.json",
+          "region": "us-west-2",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::023681921339:role/cdk-hnb659fds-file-publishing-role-023681921339-us-west-2"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}

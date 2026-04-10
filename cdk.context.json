@@ -1,0 +1,10 @@
+{
+  "hosted-zone:account=023681921339:domainName=jamestrachy.com:region=us-east-1": {
+    "Id": "/hostedzone/Z3JPAZD49ZA320",
+    "Name": "jamestrachy.com."
+  },
+  "hosted-zone:account=023681921339:domainName=jamestrachy.com:region=us-west-2": {
+    "Id": "/hostedzone/Z3JPAZD49ZA320",
+    "Name": "jamestrachy.com."
+  }
+}

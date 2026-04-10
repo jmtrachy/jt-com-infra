@@ -1,0 +1,114 @@
+{
+  "version": "41.0.0",
+  "artifacts": {
+    "PlatformStack.assets": {
+      "type": "cdk:asset-manifest",
+      "properties": {
+        "file": "PlatformStack.assets.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+      }
+    },
+    "PlatformStack": {
+      "type": "aws:cloudformation:stack",
+      "environment": "aws://023681921339/us-west-2",
+      "properties": {
+        "templateFile": "PlatformStack.template.json",
+        "terminationProtection": false,
+        "validateOnSynth": false,
+        "assumeRoleArn": "arn:${AWS::Partition}:iam::023681921339:role/cdk-hnb659fds-deploy-role-023681921339-us-west-2",
+        "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::023681921339:role/cdk-hnb659fds-cfn-exec-role-023681921339-us-west-2",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-023681921339-us-west-2/07c3c35c41cde7b78b7b40ad97b64b9e7c796b662ca7e4a75f5f62e3b04bcf23.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
+        "additionalDependencies": [
+          "PlatformStack.assets"
+        ],
+        "lookupRole": {
+          "arn": "arn:${AWS::Partition}:iam::023681921339:role/cdk-hnb659fds-lookup-role-023681921339-us-west-2",
+          "requiresBootstrapStackVersion": 8,
+          "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+        }
+      },
+      "dependencies": [
+        "PlatformStack.assets"
+      ],
+      "metadata": {
+        "/PlatformStack/WildcardCert/CertificateRequestorFunction": [
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 0
+          }
+        ],
+        "/PlatformStack/WildcardCert/CertificateRequestorFunction/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "WildcardCertCertificateRequestorFunctionServiceRoleA5396E91"
+          }
+        ],
+        "/PlatformStack/WildcardCert/CertificateRequestorFunction/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "WildcardCertCertificateRequestorFunctionServiceRoleDefaultPolicyF7725C10"
+          }
+        ],
+        "/PlatformStack/WildcardCert/CertificateRequestorFunction/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "WildcardCertCertificateRequestorFunction21B0D47D"
+          }
+        ],
+        "/PlatformStack/WildcardCert/CertificateRequestorResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "WildcardCertCertificateRequestorResource34EDC43C"
+          }
+        ],
+        "/PlatformStack/HostedZoneIdParam/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "HostedZoneIdParamBAD9B9AD"
+          }
+        ],
+        "/PlatformStack/HostedZoneNameParam/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "HostedZoneNameParam3007E8B7"
+          }
+        ],
+        "/PlatformStack/WildcardCertArnParam/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "WildcardCertArnParam2C1ECC71"
+          }
+        ],
+        "/PlatformStack/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/PlatformStack/BootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BootstrapVersion"
+          }
+        ],
+        "/PlatformStack/CheckBootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CheckBootstrapVersion"
+          }
+        ]
+      },
+      "displayName": "PlatformStack"
+    },
+    "Tree": {
+      "type": "cdk:tree",
+      "properties": {
+        "file": "tree.json"
+      }
+    }
+  },
+  "minimumCliVersion": "2.1005.0"
+}
